@@ -30,7 +30,20 @@ namespace RotaCerta.Application.Queries.Assinatura
             if (assinatura is null)
                 return ResultViewModel<StatusAssinaturaViewModel>.Error("Assinatura não encontrada.");
 
-            int? diasRestantes = assinatura.Status switch
+
+            var hoje = DateTime.UtcNow.Date;
+
+            var status = assinatura.Status;
+
+            // Ativa com data de cobrança já passada = vencida (mesmo que o webhook tenha se perdido)
+            if (status == StatusAssinatura.Ativa
+                && assinatura.ProximaCobrancaEm.HasValue
+                && assinatura.ProximaCobrancaEm.Value.Date < hoje)
+            {
+                status = StatusAssinatura.Inadimplente;
+            }
+
+            int? diasRestantes = status switch
             {
                 StatusAssinatura.TrialAtivo => (assinatura.TrialFimEm.Date - DateTime.UtcNow.Date).Days,
                 StatusAssinatura.Ativa when assinatura.ProximaCobrancaEm.HasValue =>
@@ -39,7 +52,7 @@ namespace RotaCerta.Application.Queries.Assinatura
             };
 
             var viewModel = new StatusAssinaturaViewModel(
-                assinatura.Status.ToString(),
+                status.ToString(),
                 assinatura.TrialFimEm,
                 assinatura.ProximaCobrancaEm,
                 diasRestantes

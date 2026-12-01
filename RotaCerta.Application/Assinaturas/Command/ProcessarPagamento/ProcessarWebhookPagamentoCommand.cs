@@ -10,5 +10,6 @@ namespace RotaCerta.Application.Assinaturas.Command.ProcessarPagamento
     string Evento,
     string? GatewayAssinaturaId,
     string? PaymentId,
-    string? PaymentStatus) : IRequest<ResultViewModel>;
+    string? PaymentStatus,
+    DateTime? VencimentoCobranca = null) : IRequest<ResultViewModel>;
 }

@@ -2094,7 +2094,8 @@
         "required": [
           "id",
           "subscription",
-          "status"
+          "status",
+          "dueDate"
         ],
         "type": "object",
         "properties": {
@@ -2108,6 +2109,12 @@
             ]
           },
           "status": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "dueDate": {
             "type": [
               "null",
               "string"

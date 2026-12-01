@@ -37,15 +37,22 @@ namespace RotaCerta.API.Controllers
                 return Unauthorized();
             }
 
+            DateTime? vencimento = DateTime.TryParse(
+                payload.Payment?.DueDate,
+                System.Globalization.CultureInfo.InvariantCulture,
+                System.Globalization.DateTimeStyles.None,
+                out var d) ? d : null;
+
             var command = new ProcessarWebhookPagamentoCommand(
                 payload.Event,
                 payload.Payment?.Subscription,
                 payload.Payment?.Id,
-                payload.Payment?.Status);
+                payload.Payment?.Status,
+                vencimento);
 
             await _mediator.Send(command, cancellationToken);
 
             return Ok(new { received = true });
         }
     }
-}
+    }

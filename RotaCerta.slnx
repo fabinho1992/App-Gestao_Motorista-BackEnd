@@ -4,4 +4,5 @@
   <Project Path="RotaCerta.Domain/RotaCerta.Domain.csproj" />
   <Project Path="RotaCerta.Extensions/RotaCerta.Extensions.csproj" />
   <Project Path="RotaCerta.Infraestructure/RotaCerta.Infraestructure.csproj" />
+  <Project Path="RotaCerta.TesteUnitarios/RotaCerta.TesteUnitarios.csproj" Id="f1e78406-52e4-4931-b24f-fbe141602c4b" />
 </Solution>

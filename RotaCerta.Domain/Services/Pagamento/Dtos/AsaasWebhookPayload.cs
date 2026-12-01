@@ -10,7 +10,8 @@ namespace RotaCerta.Domain.Services.Pagamento.Dtos
         [property: JsonPropertyName("payment")] AsaasWebhookPayment? Payment);
 
     public record AsaasWebhookPayment(
-        [property: JsonPropertyName("id")] string Id,
-        [property: JsonPropertyName("subscription")] string? Subscription,
-        [property: JsonPropertyName("status")] string? Status);
+    [property: JsonPropertyName("id")] string Id,
+    [property: JsonPropertyName("subscription")] string? Subscription,
+    [property: JsonPropertyName("status")] string? Status,
+    [property: JsonPropertyName("dueDate")] string? DueDate);
 }

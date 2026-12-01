@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RotaCerta.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48699a5bdd43b09ecdeca873cb10ec71273946bc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40ab1ab77ae4b298064dd564d7eb64de7c9b8cba")]
 [assembly: System.Reflection.AssemblyProductAttribute("RotaCerta.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RotaCerta.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -75,6 +75,6 @@ public class Motorista : BaseEntity
     /// <summary>
     /// Retorna true se a CNH vence nos próximos 'dias' dias.
     /// </summary>
-    public bool CnhProximaDoVenciment (int dias = 30)
+    public bool CnhProximaDoVencimento (int dias = 30)
         => VencimentoCnh <= DateOnly.FromDateTime(DateTime.Today.AddDays(dias));
 }

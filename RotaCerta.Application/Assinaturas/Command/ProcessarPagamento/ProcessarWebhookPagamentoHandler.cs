@@ -31,7 +31,7 @@ namespace RotaCerta.Application.Assinaturas.Command.ProcessarPagamento
             {
                 case "PAYMENT_CONFIRMED":
                 case "PAYMENT_RECEIVED":
-                    assinatura.ConfirmarPagamento();
+                    assinatura.ConfirmarPagamento(request.VencimentoCobranca);
                     break;
                 case "PAYMENT_OVERDUE":
                     assinatura.MarcarInadimplente();
