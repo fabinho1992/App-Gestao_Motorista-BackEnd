@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RotaCerta.Infraestructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25343a26d79261a3afe82be6a61ef7f6346fb316")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aa7dd41d16ed364b11c0f28612e02f1959a5e18b")]
 [assembly: System.Reflection.AssemblyProductAttribute("RotaCerta.Infraestructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RotaCerta.Infraestructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
